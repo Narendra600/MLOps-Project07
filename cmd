@@ -62,8 +62,13 @@ docker login
 docker tag it-career-api vikas4cloud/it-career-api:latest
 12.3: Push Image
 docker push vikas4cloud/it-career-api:latest
+
+go to AWS IAM create user provide the Admin permison generate the Accesskey and secret key 
+
+aws configure 
  
 Create Cluster using eksctl
+
 eksctl create cluster \
 --name mlops-cluster \
 --region ap-south-1 \
