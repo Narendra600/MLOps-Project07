@@ -1,0 +1,17 @@
+Here is a summary of the meeting so far:
+
+The session is titled "Project 7: MLOps - Train the Model on AWS EKS with Python and Make OPS with Bat." It is led by Vikas from CloudDevOpsHub.
+
+The main topics covered are:
+
+Introduction to MLOps: Vikas explained what MLOps is - it is the combination of machine learning model management with DevOps practices. He differentiated MLOps from DevOps, AIOps, and LLMOps. In DevOps, the focus is on code, build, and deployment (CICD). In MLOps, the focus is on training data models, deploying them, and continuously retraining them with new data.
+
+Project Overview: The project is an "IT Career Upscaling Prediction System" built on machine learning. It analyzes parameters like years of experience, current salary, skills, certifications, and coding ability to predict expected salary benchmarks. The application will run on AWS EKS (Kubernetes-based) with a FastAPI user interface.
+
+Key components discussed: There is a train.py file used to train the machine learning model. Libraries mentioned include Scikit-learn, NumPy, Pandas, Matplotlib, and TensorFlow. Models like Isolation Forest and Gemini were also referenced from previous sessions.
+
+Infrastructure Setup: Vikas explained the session will cover two parts - one using a simple Virtual Machine (EC2 on AWS) and another using Kubernetes (AWS EKS). He began the practical demo by creating an EC2 Ubuntu instance on AWS, selecting an appropriate size (around 30GB storage), creating a key pair, and opening port 8000 in the security group inbound rules.
+
+Connecting to the VM: The session was moving toward connecting to the EC2 instance, with participants being guided to use MobaXterm or the AWS console to connect.
+
+The session is interactive, with Vikas frequently asking participants to respond and encouraging them to turn on their cameras and engage actively.
