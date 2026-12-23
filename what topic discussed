@@ -1,0 +1,15 @@
+Here is a summary of the topics discussed in the meeting:
+
+Introduction to MLOps: The session began with an explanation of what MLOps is, describing it as the combination of machine learning model management with DevOps operations. The instructor clarified how MLOps differs from standard DevOps practices.
+
+Difference between MLOps, DevOps, AIOps, and LLMOps: The instructor compared these concepts, explaining that DevOps focuses on CICD and SDLC processes, MLOps focuses on training, deploying, and monitoring machine learning models, AIOps uses AI for log analysis and root cause analysis, and LLMOps deals with deployment and fine-tuning of large language models.
+
+Project Overview - IT Career Upscaling Prediction System: The project being built is a machine learning-based system that predicts whether an IT professional's salary is appropriate based on their experience, skills, certifications, and coding abilities.
+
+ML Libraries and Models Used: The group recalled libraries used in previous sessions, including Scikit-learn, NumPy, Pandas, Matplotlib, TensorFlow, and models like Isolation Forest and Gemini.
+
+Project Architecture and Flow: The instructor explained the flow involving a train.py file for training the model, deployment using FastAPI for the UI, and running the application on AWS EKS (Kubernetes-based cluster).
+
+Infrastructure Setup Plan: The session was divided into two parts - first setting up the application on a simple Virtual Machine (EC2 instance on AWS), and then deploying it on an AWS EKS Kubernetes cluster.
+
+AWS EC2 Instance Creation: The instructor began the practical part by logging into AWS and starting to create an Ubuntu EC2 instance with approximately 30GB storage and port 8000 open, naming it "Project 7 MLOps."
