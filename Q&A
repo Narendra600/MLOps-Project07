@@ -23,3 +23,31 @@ Answer: EKSCTL is a command line utility used to interact with and create Amazon
 Scenario 6: How to Create a Kubernetes Cluster Manually?
 Question: How do you create a Kubernetes cluster manually?
 Answer: You use the EKSCTL utility along with kubectl. First install kubectl and EKSCTL, configure AWS CLI with proper IAM user credentials, and then use EKSCTL commands to create the EKS cluster on AWS.
+
+
+
+Here are key Q&A from the session:
+
+Q1: What is FastAPI?
+A1: FastAPI is a Python web framework used for developing backend applications and APIs. It is extremely fast and commonly used for Python backends, especially for AI and ML applications. It works similar to Flask but is faster.
+
+Q2: What HTTP methods are used in APIs?
+A2: The main HTTP methods are GET, POST, PUT, and DELETE. GET is used to gather/fetch information, POST is used to send/input data into a system.
+
+Q3: What is the purpose of the "enable" command for Docker service?
+A3: When you enable a service like Docker, it ensures the service starts automatically when the VM is restarted. This is a common interview scenario question.
+
+Q4: What is EKSCTL?
+A4: EKSCTL is a command line utility used to connect with and manage AWS EKS (Elastic Kubernetes Service) clusters, similar to how kubectl is used for Kubernetes.
+
+Q5: How do you create an IAM user and configure AWS CLI?
+A5: Go to AWS IAM, create a user, assign it to an admin group, then create an access key (CLI type). Use the command "aws configure" on your terminal and enter the access key and secret key to set up the connection.
+
+Q6: How do you build and push a Docker image?
+A6: First build the Docker image using the Docker build command with the Dockerfile. Then log in to Docker Hub, tag the image with your username, and push it to your Docker Hub repository.
+
+Q7: Why do we need an IAM user for EKS cluster creation?
+A7: To integrate the VM or local environment with AWS EKS, you need an IAM user with an access key and secret access key. This allows the AWS CLI to authenticate and communicate with AWS services.
+
+Q8: What is the role of kubectl?
+A8: kubectl is a command line tool used to interact with and manage Kubernetes clusters. It allows you to run commands against clusters to deploy applications and manage resources.
