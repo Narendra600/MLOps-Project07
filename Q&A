@@ -1,0 +1,25 @@
+Here are the key scenario-based questions and answers covered in the session:
+
+Scenario 1: Docker Service Not Starting After VM Restart
+Question: You are running Docker on a VM. The VM gets restarted and Docker does not come up automatically. How will you fix this?
+Answer: Use the "enable" command for the Docker service (systemctl enable docker). This ensures that Docker will automatically start whenever the VM is rebooted. This is a daemon-level configuration that keeps the service persistent across restarts.
+
+Scenario 2: What is FastAPI and Why is it Used?
+Question: What is FastAPI in Python?
+Answer: FastAPI is a Python web framework used to develop backend APIs. It is similar to Flask but extremely fast. It is commonly used for Python backends, especially for AI and ML applications. It hosts servers and communicates between frontend applications and ML models to return responses.
+
+Scenario 3: How Do APIs Communicate?
+Question: How do APIs talk to each other or to users?
+Answer: APIs communicate using HTTP methods - GET (to retrieve/gather information), POST (to send/insert data into the system), PUT (to update data), and DELETE (to remove data). Responses are typically returned in JSON format.
+
+Scenario 4: How to Push a Docker Image from Local Machine?
+Question: How do you push a Docker image from a local machine to Docker Hub?
+Answer: First, log in to Docker Hub using docker login with OTP or credentials. Then tag the image with your Docker Hub username. Finally, push the image using the docker push command. The repository gets created automatically upon push.
+
+Scenario 5: What is EKSCTL?
+Question: What is EKSCTL?
+Answer: EKSCTL is a command line utility used to interact with and create Amazon EKS (Elastic Kubernetes Service) clusters on AWS. It is similar to kubectl but specifically designed for managing EKS clusters. It is a required dependency when working with EKS on AWS.
+
+Scenario 6: How to Create a Kubernetes Cluster Manually?
+Question: How do you create a Kubernetes cluster manually?
+Answer: You use the EKSCTL utility along with kubectl. First install kubectl and EKSCTL, configure AWS CLI with proper IAM user credentials, and then use EKSCTL commands to create the EKS cluster on AWS.
