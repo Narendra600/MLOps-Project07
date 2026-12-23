@@ -13,3 +13,22 @@ Project Architecture and Flow: The instructor explained the flow involving a tra
 Infrastructure Setup Plan: The session was divided into two parts - first setting up the application on a simple Virtual Machine (EC2 instance on AWS), and then deploying it on an AWS EKS Kubernetes cluster.
 
 AWS EC2 Instance Creation: The instructor began the practical part by logging into AWS and starting to create an Ubuntu EC2 instance with approximately 30GB storage and port 8000 open, naming it "Project 7 MLOps."
+
+
+Based on the meeting context, here are the main topics discussed:
+
+FastAPI - The team discussed what FastAPI is, with participants explaining it is a Python web framework used for building backend applications and APIs, similar to Flask. It is commonly used for AI/ML applications.
+
+API Methods - The discussion covered HTTP methods including GET, POST, PUT, and DELETE, explaining when each is used (GET for gathering information, POST for inserting data into a system).
+
+Running the API - Vikas demonstrated running an application on port 8000 and showed the API live on the UI, explaining how APIs communicate between frontend and backend.
+
+Career Advice - There was a brief discussion about focusing on niche skills like system design, cloud architecture, and leadership to improve career growth and salary packages.
+
+Docker Installation - The team walked through steps to install and configure Docker on a VM, including updating packages, installing Docker, starting and enabling the Docker service, creating a Docker user group, and checking the Docker version.
+
+Kubernetes Setup - The discussion moved to setting up a Kubernetes cluster manually. This included downloading the kubectl utility, setting permissions, moving it to the local bin folder, and verifying the kubectl version (1.38).
+
+Interview Scenario Question - Vikas discussed a scenario-based interview question about how to ensure Docker automatically restarts when a VM reboots, with the answer being the use of the "enable" command for the service daemon.
+
+The overall session was focused on deploying a machine learning model using Docker and Kubernetes on AWS EKS.
